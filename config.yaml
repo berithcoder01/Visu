@@ -1,0 +1,37 @@
+# ─── Visu — Configuração ─────────────────────────────────────────────────────
+
+# Chave da API do Claude (Anthropic)
+# Obtenha em: https://console.anthropic.com/
+claude_api_key: "SUA_CHAVE_AQUI"
+
+# Modelo do Claude a usar
+# claude-opus-4-5 = mais capaz (recomendado para acessibilidade)
+# claude-haiku-4-5-20251001 = mais rápido e barato
+modelo: "claude-opus-4-5"
+
+# ─── Piper TTS ───────────────────────────────────────────────────────────────
+piper:
+  # Caminho para o executável do Piper
+  executavel: "/usr/local/bin/piper"
+
+  # Caminho para o modelo de voz (.onnx)
+  # Modelos PT-BR disponíveis em: https://huggingface.co/rhasspy/piper-voices
+  # Recomendado: faber (masculino) ou edresson (masculino, mais natural)
+  modelo: "/home/SEU_USUARIO/.local/share/piper/pt_BR-faber-medium.onnx"
+
+  # Player de áudio: aplay (ALSA), paplay (PulseAudio), pw-play (PipeWire)
+  player: "aplay"
+
+# ─── STT (Whisper) ───────────────────────────────────────────────────────────
+whisper:
+  # Modelos disponíveis: tiny, base, small, medium, large
+  # small = bom equilíbrio qualidade/velocidade para PT-BR
+  modelo: "small"
+
+  # Segundos de gravação por ativação
+  segundos_gravacao: 5
+
+# ─── Hotkey ──────────────────────────────────────────────────────────────────
+# Tecla para ativar o Visu (F9 é o padrão)
+# Opções: f9, f10, f11, f12
+hotkey: "f9"

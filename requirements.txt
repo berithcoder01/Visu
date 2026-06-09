@@ -1,0 +1,7 @@
+anthropic>=0.25.0
+pynput>=1.7.6
+pyyaml>=6.0
+openai-whisper>=20231117
+sounddevice>=0.4.6
+soundfile>=0.12.1
+pyatspi>=2.46.0
